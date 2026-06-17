@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RevitAddIns>
+  <AddIn Type="Command">
+    <Name>一键标记封闭区域管线 V1.1</Name>
+    <Assembly>E:\Claude Code Doc\Revit插件\ID查分布位置\MEPRegionMarker\bin\Debug\MEPRegionMarker_V1.1.dll</Assembly>
+    <ClientId>a8b9c1d2-e3f4-5678-9abc-def012345679</ClientId>
+    <FullClassName>MEPRegionMarker.Command</FullClassName>
+    <Description>V1.1 — 炸开封闭区域、嵌套检测、空间预过滤、串行处理</Description>
+    <VendorId>Custom</VendorId>
+  </AddIn>
+</RevitAddIns>

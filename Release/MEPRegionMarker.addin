@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RevitAddIns>
+  <AddIn Type="Command">
+    <Name>一键标记封闭区域管线</Name>
+    <Assembly>C:\ProgramData\Autodesk\Revit\Addins\2022\MEPRegionMarker.dll</Assembly>
+    <ClientId>a8b9c1d2-e3f4-5678-9abc-def012345678</ClientId>
+    <FullClassName>MEPRegionMarker.Command</FullClassName>
+    <Description>标记完全落在封闭区域内的机电构件</Description>
+    <VendorId>Custom</VendorId>
+  </AddIn>
+</RevitAddIns>
